@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Currency Converter — Vanilla</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Currency Converter</h1>
+
+    <form id="convForm">
+      <div class="row">
+        <label>Amount</label>
+        <input type="number" step="any" id="amount" value="100" required />
+      </div>
+
+      <div class="row">
+        <label>From</label>
+        <select id="fromCurr"></select>
+      </div>
+
+      <div class="row">
+        <label>To</label>
+        <select id="toCurr"></select>
+      </div>
+
+      <div class="row small">
+        <label><input type="checkbox" id="preferLive" checked /> Prefer live rates</label>
+      </div>
+
+      <div class="row">
+        <button type="submit">Convert</button>
+        <button type="button" id="swapBtn">Swap</button>
+      </div>
+    </form>
+
+    <section id="result" class="card hidden"></section>
+
+    <footer class="muted">Backend API: <code>http://localhost:5000/api</code></footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
